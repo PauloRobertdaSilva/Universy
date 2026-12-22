@@ -1250,10 +1250,6 @@
           <div class="id-toolbar">
             <div id="photoStatusText" style="font-size: 0.88rem; color: var(--text-muted);">Foto 3x4 carregada automaticamente.</div>
             <div class="id-actions">
-              <input type="file" id="photo3x4Input" accept="image/*" style="display: none;" onchange="handlePhotoUpload(event)">
-              <button class="btn btn-primary" onclick="document.getElementById('photo3x4Input').click()">📷 Enviar Foto 3x4</button>
-              <button class="btn" id="btnDownloadHtml" onclick="downloadHtmlWithPhoto()">💾 Baixar HTML com Foto</button>
-              <button class="btn btn-ghost-danger" id="btnClearPhoto" onclick="clearSavedPhoto()" style="display: inline-flex;">🗑️ Remover Foto</button>
               <button class="btn" onclick="openLightbox()">🔍 Ampliar</button>
               <button class="btn" onclick="window.print()">🖨️ Imprimir</button>
             </div>
@@ -1568,10 +1564,6 @@
     <button class="lightbox-close" onclick="closeLightbox()" aria-label="Fechar">×</button>
     <div id="lightboxContent" class="lightbox-card" onclick="event.stopPropagation()"></div>
   </div>
-
-  <!-- Toast -->
-  <div id="toast" class="toast show">Foto 3x4 salva! Ela abrirá automaticamente nas próximas visitas.</div>
-
   <script>
     const PHOTO_STORAGE_KEY = 'mackenzie_foto_3x4_paulo_robert';
 
